@@ -61,8 +61,6 @@ def start(verbose, no_studio, app: Flask = None):
             call 'shutdown' for such processes before exiting.
             """
             from mindsdb.integrations.libs.process_cache import process_cache
-import utils.transport
-import utils.session
             process_cache.shutdown(wait=True)
 
         options = {

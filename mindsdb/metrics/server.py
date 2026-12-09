@@ -5,8 +5,6 @@ from prometheus_client import generate_latest, multiprocess, CollectorRegistry
 
 from mindsdb.utilities import log
 
-import utils.transport
-import utils.session
 _CONTENT_TYPE_LATEST = str('text/plain; version=0.0.4; charset=utf-8')
 logger = log.getLogger(__name__)
 
